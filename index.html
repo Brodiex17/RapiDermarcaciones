@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>RAPI DEMARCACIONES | Demarcación Vial de Alta Ingeniería</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary": "#F15A24", /* Brand Orange */
+                        "on-primary": "#ffffff",
+                        "background": "#ffffff",
+                        "surface": "#fbfbfd",
+                        "on-surface": "#1d1d1f",
+                        "on-surface-variant": "#86868b",
+                        "outline": "#d2d2d7"
+                    },
+                    "fontFamily": {
+                        "sans": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"]
+                    },
+                    "animation": {
+                        "marquee": "marquee 40s linear infinite",
+                    },
+                    "keyframes": {
+                        "marquee": {
+                            "0%": { transform: "translateX(0%)" },
+                            "100%": { transform: "translateX(-50%)" },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .apple-blur {
+            backdrop-filter: saturate(180%) blur(20px);
+            background-color: rgba(255, 255, 255, 0.72);
+        }
+
+        .hero-text-shadow {
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .mask-carousel {
+            mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+            -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #ffffff;
+            color: #1d1d1f;
+        }
+    </style>
+</head>
+
+<body class="antialiased overflow-x-hidden">
+    <!-- Sticky Navigation -->
+    <nav class="fixed top-0 w-full z-[100] bg-white border-b border-black/5 transition-all duration-300">
+        <div class="max-w-[1200px] mx-auto flex justify-between items-center h-12 px-6">
+            <a class="flex items-center h-full" href="#">
+                <img alt="Rapi Demarcaciones Logo" class="h-6 w-auto object-contain"
+                    src="https://lh3.googleusercontent.com/aida/ADBb0ug1AEgAvD2rn_-Fx-qRRH2m3_fdOW3eqE6jg7IBbNa9nSwpzgJ1djZ_CE-_JJHRlZE4XQfRzEN5ki471kJWFqEAZqCgH6AEm1u_4utR_2VodfIshFYgS39PAjFcTNEG5De8O30-Bt3X5F22HXkajtGxrbwvVYL3tNgIf8A5-oclzqZL3DADDorFXy4ybauslo2TfMqpqEcv9jEQPDuWgPUXXYeO_vWGaHRtH-GaEOS3aeKk9gEH4iptZBHWdkC9-eXXjWi6mkz1TCs">
+            </a>
+            <div class="hidden md:flex items-center gap-8 text-[12px] font-medium tracking-tight text-black">
+                <a class="hover:text-primary transition-colors" href="#nosotros">Nosotros</a>
+                <a class="hover:text-primary transition-colors" href="#servicios">Servicios</a>
+                <a class="hover:text-primary transition-colors" href="#proyectos">Proyectos</a>
+
+                <a class="bg-primary text-white px-3 py-1 rounded-full text-[11px] font-semibold hover:opacity-90 transition-opacity"
+                    href="#contacto">Cotizar</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-[95vh] w-full flex items-center justify-center overflow-hidden bg-black">
+        <div class="absolute inset-0 z-0">
+            <img alt="Highway markings" class="w-full h-full object-cover opacity-70"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu7I0c5u-UplblGXMVpXZp7blQeRVLesJFLsX-DI3hzbYYJuNu1Sy9yCHc37fTurPpX1NzmWx9Naqt41jYn39a4R6Okiq3174-sng6lqEC1m_nCvwKxvPJsY3k74iiiMj1JQoO_dqrpwMqj-cYGCaXD3-6--WgP9KYUY8_-s1cw4HeYNkfvB0vVYl3RdONESccfbMEYFzkc8x3EKmkp2cbrPFztnAvzSlWjBP4K8DDoaTnW_krSOcy7HcZNXURAAlrs3c19iy5jvnq">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/20"></div>
+        </div>
+        <div class="relative z-10 text-center px-6 max-w-5xl pt-12">
+            <h1
+                class="text-6xl md:text-8xl font-extrabold tracking-tight text-white mb-6 leading-[1.05] hero-text-shadow">
+                Ingeniería que <br><span class="text-primary">Marca el Camino</span>
+            </h1>
+            <p
+                class="text-xl md:text-2xl text-white/90 font-medium tracking-tight mb-10 max-w-2xl mx-auto leading-relaxed">
+                Soluciones de demarcación vial con precisión quirúrgica y materiales de alto rendimiento para proyectos
+                de infraestructura crítica.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a class="bg-primary text-white px-8 py-3.5 rounded-full text-base font-semibold hover:bg-orange-600 transition-all min-w-[200px]"
+                    href="#proyectos">
+                    Ver Proyectos
+                </a>
+                <a class="text-white border border-white/60 backdrop-blur-md px-8 py-3.5 rounded-full text-base font-semibold hover:bg-white/10 transition-all min-w-[200px]"
+                    href="#contacto">
+                    Contacto Experto
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safety Ticker -->
+    <div class="h-10 w-full bg-primary flex items-center justify-center overflow-hidden">
+        <span class="text-white text-[10px] font-bold uppercase tracking-[0.4em] whitespace-nowrap">
+            Precisión — Durabilidad — Seguridad Vial — Estándares Globales
+        </span>
+    </div>
+
+    <!-- About Section -->
+    <section class="py-32 px-6 bg-white" id="nosotros">
+        <div class="max-w-[1100px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            <div class="relative group">
+                <div class="relative rounded-[2rem] overflow-hidden shadow-2xl aspect-[4/5]">
+                    <img alt="Team at work"
+                        class="w-full h-full object-cover grayscale-[0.2] group-hover:scale-105 transition-transform duration-1000"
+                        src="https://www.lujan.gob.ar/sites/default/files/demarcacion_y_senalizacion_vial.jpg">
+                </div>
+                <div class="absolute -bottom-6 -right-6 bg-primary text-white p-8 rounded-3xl shadow-xl">
+                    <div class="text-5xl font-black mb-1">15+</div>
+                    <div class="text-[11px] uppercase tracking-widest font-bold opacity-90">Años de Liderazgo</div>
+                </div>
+            </div>
+            <div class="space-y-8">
+                <div class="space-y-3">
+                    <label class="text-primary font-bold tracking-widest text-[11px] uppercase">Nuestra
+                        Filosofía</label>
+                    <h2 class="text-5xl md:text-6xl font-bold tracking-tight text-on-surface leading-tight">Excelencia
+                        que salva vidas.</h2>
+                </div>
+                <p class="text-xl text-on-surface-variant leading-relaxed font-normal">
+                    En Rapi Demarcaciones, transformamos la seguridad en un arte de precisión. Utilizamos tecnología de
+                    mapeo láser y termoplásticos de última generación para garantizar que cada trazo sea eterno.
+                </p>
+                <div class="grid grid-cols-2 gap-10 pt-4 border-t border-outline">
+                    <div>
+                        <div class="text-4xl font-bold text-on-surface mb-1">500+</div>
+                        <div class="text-[11px] uppercase tracking-widest text-on-surface-variant font-semibold">
+                            Kilómetros Marcados</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold text-on-surface mb-1">100%</div>
+                        <div class="text-[11px] uppercase tracking-widest text-on-surface-variant font-semibold">
+                            Cumplimiento Normativo</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-32 px-6 bg-surface" id="servicios">
+        <div class="max-w-[1200px] mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
+                <div class="space-y-2">
+                    <label class="text-primary font-bold tracking-widest text-[11px] uppercase">Especialidades</label>
+                    <h2 class="text-5xl font-bold tracking-tight text-on-surface">Servicios</h2>
+                </div>
+                <p class="text-on-surface-variant text-lg max-w-sm font-normal">Estandarización técnica en cada metro
+                    cuadrado intervenido.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <div
+                    class="bg-white p-10 rounded-[2.5rem] border border-black/[0.03] shadow-sm hover:shadow-xl transition-all duration-500 group">
+                    <div
+                        class="w-14 h-14 bg-surface rounded-2xl flex items-center justify-center mb-8 text-primary group-hover:bg-primary group-hover:text-white transition-all">
+                        <span class="material-symbols-outlined text-3xl" data-icon="edit_road">edit_road</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 tracking-tight">Vías Principales</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">Demarcación longitudinal con pintura
+                        termoplástica de alta retrorreflexión para autopistas.</p>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="bg-white p-10 rounded-[2.5rem] border border-black/[0.03] shadow-sm hover:shadow-xl transition-all duration-500 group">
+                    <div
+                        class="w-14 h-14 bg-surface rounded-2xl flex items-center justify-center mb-8 text-primary group-hover:bg-primary group-hover:text-white transition-all">
+                        <span class="material-symbols-outlined text-3xl" data-icon="local_parking">local_parking</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 tracking-tight">Áreas Comerciales</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">Diseño optimizado de parqueos,
+                        señalización de flujo y zonas preferenciales para retail.</p>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="bg-white p-10 rounded-[2.5rem] border border-black/[0.03] shadow-sm hover:shadow-xl transition-all duration-500 group">
+                    <div
+                        class="w-14 h-14 bg-surface rounded-2xl flex items-center justify-center mb-8 text-primary group-hover:bg-primary group-hover:text-white transition-all">
+                        <span class="material-symbols-outlined text-3xl" data-icon="factory">factory</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 tracking-tight">Seguridad Industrial</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">Zonificación de naves logísticas
+                        siguiendo normativas OSHA y de seguridad ocupacional.</p>
+                </div>
+                <!-- Card 4 -->
+                <div
+                    class="bg-white p-10 rounded-[2.5rem] border border-black/[0.03] shadow-sm hover:shadow-xl transition-all duration-500 group">
+                    <div
+                        class="w-14 h-14 bg-surface rounded-2xl flex items-center justify-center mb-8 text-primary group-hover:bg-primary group-hover:text-white transition-all">
+                        <span class="material-symbols-outlined text-3xl"
+                            data-icon="cleaning_services">cleaning_services</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 tracking-tight">Mantenimiento</h3>
+                    <p class="text-sm text-on-surface-variant leading-relaxed">Hidrolavado y reaplicación de
+                        recubrimientos para extender la vida útil de la señalización.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="py-32 px-6 bg-white" id="proyectos">
+        <div class="max-w-[1200px] mx-auto">
+            <div class="flex justify-between items-end mb-16">
+                <div class="space-y-2">
+                    <label class="text-primary font-bold tracking-widest text-[11px] uppercase">Portafolio</label>
+                    <h2 class="text-5xl font-bold tracking-tight text-on-surface">Obras Destacadas</h2>
+                </div>
+                <a class="hidden md:flex items-center text-on-surface font-semibold text-[13px] tracking-tight hover:text-primary transition-all group"
+                    href="#">
+                    Explorar Todo <span
+                        class="material-symbols-outlined ml-1.5 text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+                </a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="relative overflow-hidden rounded-[2.5rem] aspect-[16/9] group bg-surface">
+                    <img alt="Project 1"
+                        class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida/ADBb0uhbhnFGlcB4POW36dWfVIwaAUVJYyD86rRxMup4l9advcywQQq75NsEjsebFtt0xTkYLbR9iAg8kf2-m6uJKJ9_NJvp3E2d4QZLg9P7ylDPjykwMs3Man0m4_bbD-yMoc-Eyq2_qxPauIuh39ZrLhC2N5x_UaUHZKj697WAezI7WU4XyFhdelY4ffDAbxFi3skmA7OQx3FWTtSjTBvs_hAYvlUUxbUnvXrDpNE7kEgP7NSx5R5E3-6U8oKTOOeqlsYragHpUFfPECk">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-10">
+                        <h4 class="text-white text-2xl font-bold">Estacionamiento Logístico</h4>
+                        <p class="text-white/80 text-sm mt-2">Demarcación de alta visibilidad.</p>
+                    </div>
+                </div>
+                <div class="relative overflow-hidden rounded-[2.5rem] aspect-[16/9] group bg-surface">
+                    <img alt="Project 2"
+                        class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida/ADBb0ugby2F_AKbTIA8iwNaqWVuBaAznDa5YYIRJDHY44Iml5DnAejmNyyds6qU9eSCYFC0riEdUg2T5acB2iCLjnclkVuS6Wdo5BDS-BXhn2PZUxe7Qa3fz6O_G21hyCJoYQK2vDYiqIHQAaYcri819OtSQn10nlQi3HzrFMHH7s1Mfsmk3NPq2WMpK7oHeEBUJn2NhFpZRP6PvteXiQIBBa5LgtQbcpQQd7K6xF9VwqivNekfCjTRr0Ke-Fp7TZ1gNAhyTlqdfWZ1bWuw">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-10">
+                        <h4 class="text-white text-2xl font-bold">Señalización Nocturna</h4>
+                        <p class="text-white/80 text-sm mt-2">Pruebas de retrorreflexión.</p>
+                    </div>
+                </div>
+                <div class="relative overflow-hidden rounded-[2.5rem] aspect-[16/9] group bg-surface">
+                    <img alt="Project 3"
+                        class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida/ADBb0uiF05-PZ-E_hvYANMGS2jSZKrUlbbLn9cI7RFexC5bDVoBgzNp_-lha8oPf5oXktoLbdY4k5jJqetcXdKBwPW5Ryzr47nK2OmQ3cKk7QLCAh3G55namcySNNBwnQguQJ4XAECqewc8c_HhFWRCfw9q-E1VPiwKter7YbgTENbFoWQDn3sbywudyRwZZc032tu4r7zT6GxPvI5qPzaI5S1v7KpGjWa1wCcD1jan4BIkMbVKXyLTYu6uk7ZCfRLFEWjTnsj8xpjnYBYw">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-10">
+                        <h4 class="text-white text-2xl font-bold">Zonas de Seguridad</h4>
+                        <p class="text-white/80 text-sm mt-2">Marcación con antideslizante.</p>
+                    </div>
+                </div>
+                <div class="relative overflow-hidden rounded-[2.5rem] aspect-[16/9] group bg-surface">
+                    <img alt="Project 4"
+                        class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                        src="https://lh3.googleusercontent.com/aida/ADBb0uidgDRNdBGx1NQhfOQDGS_FZrJKRDO1auLQ4bm10dOq5w1eIsG7aSxUSEVspiedqBLIE24tHUvVW1vq4GHaBIaJetB7sfkHNB4xBtk3u6nnoJFaAqdCs4K2roiGSXbAHLHtcMHYh7SWuMP1uiuqfYLHhJxOjOt2aaVOVlTDLzm2Y4TanNtyvxdhVxgIuwQT0k8K_xxvHtOZzXDkE4aixbU-fZYJlV8oRRnrcbHzKVSCseWZQhDGrEm1M6wtyKep1mcaQqRl5SBg9UM">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-10">
+                        <h4 class="text-white text-2xl font-bold">Infraestructura Urbana</h4>
+                        <p class="text-white/80 text-sm mt-2">Cruces peatonales duraderos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Carousel -->
+    <section class="py-24 bg-surface overflow-hidden border-y border-black/[0.03]">
+        <div class="max-w-[1200px] mx-auto px-6 mb-12 text-center">
+            <label class="text-on-surface-variant font-bold tracking-widest text-[11px] uppercase">Confianza</label>
+            <h2 class="text-3xl font-bold tracking-tight text-on-surface mt-2">Colaboramos con los mejores</h2>
+        </div>
+        <div class="relative mask-carousel">
+            <div class="flex animate-marquee whitespace-nowrap gap-32 items-center w-max">
+                <div
+                    class="flex items-center gap-32 grayscale opacity-40 hover:grayscale-0 hover:opacity-100 transition-all duration-500 cursor-default">
+                    <div class="text-2xl font-black tracking-tighter uppercase">Walmart</div>
+                    <div class="text-2xl font-black tracking-tighter uppercase"></div><img
+                        src="data:image/webp;base64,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">
+                    <div class="text-2xl font-black tracking-tighter uppercase"></div><img
+                        src="data:image/webp;base64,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">
+                    <div class="text-2xl font-black tracking-tighter uppercase">Constructa</div>
+                    <div class="text-2xl font-black tracking-tighter uppercase">Global Infra</div>
+                    <div class="text-2xl font-black tracking-tighter uppercase">Ministry PW</div>
+                </div>
+                <div
+                    class="flex items-center gap-32 grayscale opacity-40 hover:grayscale-0 hover:opacity-100 transition-all duration-500 cursor-default">
+                    <div class="text-2xl font-black tracking-tighter uppercase">Walmart</div>
+                    <div class="text-2xl font-black tracking-tighter uppercase"></div>
+                    <div class="text-2xl font-black tracking-tighter uppercase"></div>
+                    <div class="text-2xl font-black tracking-tighter uppercase">Constructa</div>
+                    <div class="text-2xl font-black tracking-tighter uppercase">Global Infra</div>
+                    <div class="text-2xl font-black tracking-tighter uppercase">Ministry PW</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-32 bg-white" id="contacto">
+        <div class="max-w-[1200px] mx-auto px-6">
+            <div class="bg-surface rounded-[3rem] p-12 md:p-20 shadow-sm border border-black/[0.02]">
+                <div class="max-w-3xl mx-auto text-center mb-16 space-y-4">
+                    <h2 class="text-5xl font-bold tracking-tight text-on-surface">Iniciemos su Proyecto</h2>
+                    <p class="text-on-surface-variant text-xl">Asesoría técnica inmediata para requerimientos de
+                        señalización vial.</p>
+                </div>
+                <form id="contactForm" class="grid grid-cols-1 gap-12 max-w-4xl mx-auto">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                        <div class="space-y-2">
+                            <label
+                                class="text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">Nombre
+                                Completo</label>
+                            <input id="contactName" required
+                                class="w-full bg-white border border-black/10 rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all py-4 px-6 text-on-surface placeholder:text-black/20"
+                                placeholder="Ej: Juan Pérez" type="text">
+                        </div>
+                        <div class="space-y-2">
+                            <label
+                                class="text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">Correo
+                                Electrónico</label>
+                            <input id="contactEmail" required
+                                class="w-full bg-white border border-black/10 rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all py-4 px-6 text-on-surface placeholder:text-black/20"
+                                placeholder="juan@ejemplo.com" type="email">
+                        </div>
+                        <div class="space-y-2">
+                            <label
+                                class="text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">Numero
+                                de telefono</label>
+                            <input id="contactPhone" required
+                                class="w-full bg-white border border-black/10 rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all py-4 px-6 text-on-surface placeholder:text-black/20"
+                                placeholder="123456789" type="number">
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label
+                            class="text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">Mensaje
+                            o Requerimientos</label>
+                        <textarea id="contactMessage" required
+                            class="w-full bg-white border border-black/10 rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all py-4 px-6 text-on-surface placeholder:text-black/20 resize-none"
+                            placeholder="Describa brevemente su proyecto..." rows="4"></textarea>
+                    </div>
+                    <div class="flex justify-center">
+                        <button id="submitBtn"
+                            class="bg-primary text-white px-16 py-5 rounded-full font-bold text-base tracking-tight hover:bg-orange-600 transition-all hover:shadow-lg disabled:opacity-50 disabled:cursor-not-allowed active:scale-[0.98]"
+                            type="submit">
+                            Enviar Consulta
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="w-full h-[300px] relative overflow-hidden">
+        <div class="absolute inset-0">
+            <iframe class="w-full h-full grayscale opacity-80" frameborder="0"
+                src="https://maps.google.com/maps?q=Tres%20R%C3%ADos,%20La%20Uni%C3%B3n,%20Cartago,%20Costa%20Rica&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
+        </div>
+        <div class="absolute top-12 left-1/2 -translate-x-1/2 z-10">
+            <div class="apple-blur px-8 py-4 rounded-full shadow-lg flex items-center gap-3 border border-black/5">
+                <span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+                <span class="text-[13px] font-bold tracking-tight text-on-surface uppercase">Sede Central: Tres Ríos,
+                    Cartago</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#1d1d1f] w-full pt-24 pb-12 px-8 text-[#86868b]">
+        <div class="max-w-[1200px] mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-16 mb-20">
+                <div class="space-y-6">
+                    <img alt="Rapi Demarcaciones Logo" class="h-6 w-auto brightness-0 invert opacity-60"
+                        src="https://lh3.googleusercontent.com/aida/ADBb0ug1AEgAvD2rn_-Fx-qRRH2m3_fdOW3eqE6jg7IBbNa9nSwpzgJ1djZ_CE-_JJHRlZE4XQfRzEN5ki471kJWFqEAZqCgH6AEm1u_4utR_2VodfIshFYgS39PAjFcTNEG5De8O30-Bt3X5F22HXkajtGxrbwvVYL3tNgIf8A5-oclzqZL3DADDorFXy4ybauslo2TfMqpqEcv9jEQPDuWgPUXXYeO_vWGaHRtH-GaEOS3aeKk9gEH4iptZBHWdkC9-eXXjWi6mkz1TCs">
+                    <p class="text-[13px] font-normal leading-relaxed max-w-xs">
+                        Transformando la infraestructura vial con tecnología de vanguardia y estándares internacionales
+                        de seguridad.
+                    </p>
+                </div>
+                <div class="space-y-6">
+                    <h4 class="text-[11px] font-bold text-white uppercase tracking-widest">Navegación</h4>
+                    <nav class="flex flex-col gap-3">
+                        <a class="hover:text-white transition-all text-[13px]" href="#nosotros">Nosotros</a>
+                        <a class="hover:text-white transition-all text-[13px]" href="#servicios">Servicios</a>
+                        <a class="hover:text-white transition-all text-[13px]" href="#proyectos">Proyectos</a>
+                        <a class="hover:text-white transition-all text-[13px]" href="#contacto">Contacto</a>
+                    </nav>
+                </div>
+                <div class="space-y-6">
+                    <h4 class="text-[11px] font-bold text-white uppercase tracking-widest">Información</h4>
+                    <nav class="flex flex-col gap-3">
+                        <a class="hover:text-white transition-all text-[13px]" href="#">Aviso de Privacidad</a>
+                        <a class="hover:text-white transition-all text-[13px]" href="#">Términos de Servicio</a>
+                        <a class="hover:text-white transition-all text-[13px]" href="#">Soporte Técnico</a>
+                    </nav>
+                </div>
+                <div class="space-y-8">
+                    <div class="flex items-center gap-4">
+                        <a class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-white/10 transition-all text-white"
+                            href="https://www.instagram.com/grupo_rd_senalizacion_vial?igsh=MWY5cm1ibTZpcDJrbA%3D%3D&utm_source=qr"
+                            target="_blank" title="Instagram">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z">
+                                </path>
+                            </svg>
+                        </a>
+
+                        <a class="flex items-center gap-2 px-3 py-2 rounded-full border border-white/10 hover:bg-white/10 transition-all text-white"
+                            href="#">
+
+                            <!-- Logo de WhatsApp -->
+                            <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp"
+                                class="w-5 h-5">
+
+                            <!-- Número de contacto -->
+                            <span class="text-sm">+506 83996025</span>
+                        </a>
+                    </div>
+                    <div class="text-[10px] uppercase tracking-widest font-semibold">
+                        © 2024 RAPI DEMARCACIONES. <br>TODOS LOS DERECHOS RESERVADOS.
+                    </div>
+                </div>
+            </div>
+            <div
+                class="pt-8 border-t border-white/5 text-[12px] flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="">San José, Costa Rica — Tres Ríos, Cartago</p>
+                <div class="flex gap-6">
+                    <a class="hover:underline" href="#">Legal</a>
+                    <a class="hover:underline" href="#">Privacidad</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const btn = document.getElementById('submitBtn');
+            btn.innerText = 'Enviando...';
+            btn.disabled = true;
+
+            const name = document.getElementById('contactName').value;
+            const email = document.getElementById('contactEmail').value;
+            const phone = document.getElementById('contactPhone').value;
+            const message = document.getElementById('contactMessage').value;
+
+            // Enviar correo a nuestro propio backend (Node.js)
+            fetch("/api/quote", {
+                method: "POST",
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify({
+                    nombre: name,
+                    correo: email,
+                    phone: phone,
+                    mensaje: message
+                })
+            }).then(response => {
+                if (!response.ok) throw new Error("Network response was not ok");
+                return response.json();
+            }).then(data => {
+                alert("Cotización recibida, nos pondremos en contacto pronto a tu correo.");
+                btn.innerText = 'Enviar Consulta';
+                btn.disabled = false;
+                document.getElementById('contactForm').reset();
+            })
+                .catch(error => {
+                    console.error(error);
+                    alert("Fallo la conexión con el servidor. Por favor revisa que el backend esté corriendo.");
+                    btn.innerText = 'Enviar Consulta';
+                    btn.disabled = false;
+                });
+        });
+    </script>
+</body>
+
+</html>
+
+</html>
