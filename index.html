@@ -72,9 +72,9 @@
 <body class="antialiased overflow-x-hidden">
     <!-- Sticky Navigation -->
     <nav class="fixed top-0 w-full z-[100] bg-white border-b border-black/5 transition-all duration-300">
-        <div class="max-w-[1200px] mx-auto flex justify-between items-center h-12 px-6">
+        <div class="max-w-[1200px] mx-auto flex justify-between items-center h-14 px-6">
             <a class="flex items-center h-full" href="#">
-                <img alt="Rapi Demarcaciones Logo" class="h-6 w-auto object-contain"
+                <img alt="Rapi Demarcaciones Logo" class="h-8 w-auto object-contain"
                     src="/assets/images/logo.png">
             </a>
             <div class="hidden md:flex items-center gap-8 text-[12px] font-medium tracking-tight text-black">
@@ -82,18 +82,20 @@
                 <a class="hover:text-primary transition-colors" href="#servicios">Servicios</a>
                 <a class="hover:text-primary transition-colors" href="#proyectos">Proyectos</a>
 
-                <a class="bg-primary text-white px-3 py-1 rounded-full text-[11px] font-semibold hover:opacity-90 transition-opacity"
+                <a class="bg-primary text-white px-4 py-1.5 rounded-full text-[11px] font-semibold hover:opacity-90 transition-opacity"
                     href="#contacto">Cotizar</a>
             </div>
+            <a class="md:hidden bg-primary text-white px-4 py-1.5 rounded-full text-[11px] font-semibold hover:opacity-90 transition-opacity"
+                href="#contacto">Cotizar</a>
         </div>
     </nav>
 
     <!-- Hero Section -->
     <section class="relative h-[95vh] w-full flex items-center justify-center overflow-hidden bg-black">
         <div class="absolute inset-0 z-0">
-            <img alt="Highway markings" class="w-full h-full object-cover opacity-70"
-                src="/assets/images/hero_highway.png">
-            <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-black/20"></div>
+            <img alt="Demarcación vial de alta precisión en condominio" class="w-full h-full object-cover opacity-75"
+                src="/assets/images/hero_demarcacion.jpg">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/65 via-black/45 to-black/60"></div>
         </div>
         <div class="relative z-10 text-center px-6 max-w-5xl pt-12">
             <h1
@@ -101,7 +103,7 @@
                 Ingeniería que <br><span class="text-primary">Marca el Camino</span>
             </h1>
             <p
-                class="text-xl md:text-2xl text-white/90 font-medium tracking-tight mb-10 max-w-2xl mx-auto leading-relaxed">
+                class="text-xl md:text-2xl text-white/95 font-medium tracking-tight mb-10 max-w-2xl mx-auto leading-relaxed hero-text-shadow">
                 Soluciones de demarcación vial con precisión quirúrgica y materiales de alto rendimiento para proyectos
                 de infraestructura crítica.
             </p>
@@ -130,9 +132,9 @@
         <div class="max-w-[1100px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
             <div class="relative group">
                 <div class="relative rounded-[2rem] overflow-hidden shadow-2xl aspect-[4/5]">
-                    <img alt="Team at work"
-                        class="w-full h-full object-cover grayscale-[0.2] group-hover:scale-105 transition-transform duration-1000"
-                        src="/assets/images/about_team.png">
+                    <img alt="Demarcación vial de señal de alto y flechas direccionales"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                        src="/assets/images/nosotros_condominio.jpg">
                 </div>
                 <div class="absolute -bottom-6 -right-6 bg-primary text-white p-8 rounded-3xl shadow-xl">
                     <div class="text-5xl font-black mb-1">15+</div>
@@ -235,56 +237,136 @@
                     <label class="text-primary font-bold tracking-widest text-[11px] uppercase">Portafolio</label>
                     <h2 class="text-5xl font-bold tracking-tight text-on-surface">Obras Destacadas</h2>
                 </div>
-                <a class="hidden md:flex items-center text-on-surface font-semibold text-[13px] tracking-tight hover:text-primary transition-all group"
-                    href="#">
-                    Explorar Todo <span
+                <button type="button" onclick="openLightbox(0)"
+                    class="hidden md:flex items-center text-on-surface font-semibold text-[13px] tracking-tight hover:text-primary transition-all group">
+                    Ver Galería Completa <span
                         class="material-symbols-outlined ml-1.5 text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
-                </a>
+                </button>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div class="relative overflow-hidden rounded-[2.5rem] aspect-[16/9] group bg-surface">
-                    <img alt="Project 1"
+                <!-- Proyecto 1 -->
+                <div onclick="openLightbox(0)"
+                    class="relative overflow-hidden rounded-[2.5rem] aspect-[16/10] group bg-surface cursor-pointer shadow-sm hover:shadow-xl transition-shadow duration-500">
+                    <img alt="Demarcación vial en parqueo comercial Maxi Palí" loading="lazy"
                         class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
-                        src="/assets/images/project_parking.png">
+                        src="/assets/images/proyecto_maxipali.jpg">
                     <div
-                        class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-10">
-                        <h4 class="text-white text-2xl font-bold">Estacionamiento Logístico</h4>
-                        <p class="text-white/80 text-sm mt-2">Demarcación de alta visibilidad.</p>
+                        class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 md:p-10">
+                        <h4 class="text-white text-2xl font-bold">Comercio Retail — Maxi Palí</h4>
+                        <p class="text-white/85 text-sm mt-2">Pasos peatonales, señalización de alto y cordones de seguridad.</p>
                     </div>
                 </div>
-                <div class="relative overflow-hidden rounded-[2.5rem] aspect-[16/9] group bg-surface">
-                    <img alt="Project 2"
+                <!-- Proyecto 2 -->
+                <div onclick="openLightbox(1)"
+                    class="relative overflow-hidden rounded-[2.5rem] aspect-[16/10] group bg-surface cursor-pointer shadow-sm hover:shadow-xl transition-shadow duration-500">
+                    <img alt="Parqueo en azotea con piso epóxico y reductor amarillo" loading="lazy"
                         class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
-                        src="/assets/images/project_night.png">
+                        src="/assets/images/proyecto_azotea.jpg">
                     <div
-                        class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-10">
-                        <h4 class="text-white text-2xl font-bold">Señalización Nocturna</h4>
-                        <p class="text-white/80 text-sm mt-2">Pruebas de retrorreflexión.</p>
+                        class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 md:p-10">
+                        <h4 class="text-white text-2xl font-bold">Parqueo en Azotea y Reductores</h4>
+                        <p class="text-white/85 text-sm mt-2">Demarcación en superficie epóxica, topes y zonas amarillas.</p>
                     </div>
                 </div>
-                <div class="relative overflow-hidden rounded-[2.5rem] aspect-[16/9] group bg-surface">
-                    <img alt="Project 3"
+                <!-- Proyecto 3 -->
+                <div onclick="openLightbox(2)"
+                    class="relative overflow-hidden rounded-[2.5rem] aspect-[16/10] group bg-surface cursor-pointer shadow-sm hover:shadow-xl transition-shadow duration-500">
+                    <img alt="Estacionamiento subterráneo numerado con franjas amarillas" loading="lazy"
                         class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
-                        src="/assets/images/project_safety.png">
+                        src="/assets/images/proyecto_subterraneo.jpg">
                     <div
-                        class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-10">
-                        <h4 class="text-white text-2xl font-bold">Zonas de Seguridad</h4>
-                        <p class="text-white/80 text-sm mt-2">Marcación con antideslizante.</p>
+                        class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 md:p-10">
+                        <h4 class="text-white text-2xl font-bold">Estacionamiento Subterráneo</h4>
+                        <p class="text-white/85 text-sm mt-2">Numeración de espacios, franjas de seguridad y delimitación.</p>
                     </div>
                 </div>
-                <div class="relative overflow-hidden rounded-[2.5rem] aspect-[16/9] group bg-surface">
-                    <img alt="Project 4"
+                <!-- Proyecto 4 -->
+                <div onclick="openLightbox(3)"
+                    class="relative overflow-hidden rounded-[2.5rem] aspect-[16/10] group bg-surface cursor-pointer shadow-sm hover:shadow-xl transition-shadow duration-500">
+                    <img alt="Demarcación de carriles y señal de ceda en vía pública" loading="lazy"
                         class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
-                        src="/assets/images/project_urban.png">
+                        src="/assets/images/proyecto_via_publica.jpg">
                     <div
-                        class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-10">
-                        <h4 class="text-white text-2xl font-bold">Infraestructura Urbana</h4>
-                        <p class="text-white/80 text-sm mt-2">Cruces peatonales duraderos.</p>
+                        class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 md:p-10">
+                        <h4 class="text-white text-2xl font-bold">Vía Pública y Carriles</h4>
+                        <p class="text-white/85 text-sm mt-2">Líneas longitudinales, flechas direccionales y señal de ceda.</p>
+                    </div>
+                </div>
+                <!-- Proyecto 5 -->
+                <div onclick="openLightbox(4)"
+                    class="relative overflow-hidden rounded-[2.5rem] aspect-[16/10] group bg-surface cursor-pointer shadow-sm hover:shadow-xl transition-shadow duration-500">
+                    <img alt="Espacios preferenciales Ley 7600 en adoquín" loading="lazy"
+                        class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                        src="/assets/images/proyecto_ley7600.jpg">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 md:p-10">
+                        <h4 class="text-white text-2xl font-bold">Espacios Accesibles Ley 7600</h4>
+                        <p class="text-white/85 text-sm mt-2">Estacionamientos preferenciales y zonas seguras sobre adoquín.</p>
+                    </div>
+                </div>
+                <!-- Proyecto 6 -->
+                <div onclick="openLightbox(5)"
+                    class="relative overflow-hidden rounded-[2.5rem] aspect-[16/10] group bg-surface cursor-pointer shadow-sm hover:shadow-xl transition-shadow duration-500">
+                    <img alt="Control de flujo y pasos peatonales en acceso adoquinado" loading="lazy"
+                        class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                        src="/assets/images/proyecto_acceso_adoquin.jpg">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 md:p-10">
+                        <h4 class="text-white text-2xl font-bold">Control de Flujo en Adoquín</h4>
+                        <p class="text-white/85 text-sm mt-2">Flechas direccionales, pasos peatonales y ceda en acceso.</p>
+                    </div>
+                </div>
+                <!-- Proyecto 7 -->
+                <div onclick="openLightbox(6)"
+                    class="relative overflow-hidden rounded-[2.5rem] aspect-[16/10] group bg-surface cursor-pointer shadow-sm hover:shadow-xl transition-shadow duration-500">
+                    <img alt="Parqueo asfaltado en complejo residencial" loading="lazy"
+                        class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                        src="/assets/images/proyecto_residencial.jpg">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 md:p-10">
+                        <h4 class="text-white text-2xl font-bold">Parqueo de Condominio</h4>
+                        <p class="text-white/85 text-sm mt-2">Trazado de precisión en asfalto nuevo para residenciales.</p>
+                    </div>
+                </div>
+                <!-- Proyecto 8 -->
+                <div onclick="openLightbox(7)"
+                    class="relative overflow-hidden rounded-[2.5rem] aspect-[16/10] group bg-surface cursor-pointer shadow-sm hover:shadow-xl transition-shadow duration-500">
+                    <img alt="Señalización vertical de velocidad máxima y control de acceso" loading="lazy"
+                        class="w-full h-full object-cover object-[50%_46%] transition-transform duration-1000 group-hover:scale-105"
+                        src="/assets/images/proyecto_control_acceso.jpg">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all duration-500 flex flex-col justify-end p-8 md:p-10">
+                        <h4 class="text-white text-2xl font-bold">Señalización Vertical y Accesos</h4>
+                        <p class="text-white/85 text-sm mt-2">Rotulación reglamentaria de velocidad y control vehicular.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" onclick="if(event.target === this) closeLightbox()"
+        class="fixed inset-0 z-[200] hidden bg-black/90 backdrop-blur-md flex items-center justify-center p-4 md:p-10">
+        <button type="button" onclick="closeLightbox()" aria-label="Cerrar galería"
+            class="absolute top-6 right-6 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-all">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+        <button type="button" onclick="changeLightbox(-1)" aria-label="Imagen anterior"
+            class="absolute left-4 md:left-8 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-all">
+            <span class="material-symbols-outlined">chevron_left</span>
+        </button>
+        <div class="max-w-5xl w-full flex flex-col items-center gap-4">
+            <img id="lightboxImg" src="" alt="" class="max-h-[75vh] max-w-full rounded-2xl object-contain shadow-2xl">
+            <div class="text-center">
+                <h4 id="lightboxTitle" class="text-white text-xl font-bold"></h4>
+                <p id="lightboxDesc" class="text-white/75 text-sm mt-1"></p>
+            </div>
+        </div>
+        <button type="button" onclick="changeLightbox(1)" aria-label="Imagen siguiente"
+            class="absolute right-4 md:right-8 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-all">
+            <span class="material-symbols-outlined">chevron_right</span>
+        </button>
+    </div>
 
     <!-- Client Carousel -->
     <section class="py-24 bg-surface overflow-hidden border-y border-black/[0.03]">
@@ -293,32 +375,52 @@
             <h2 class="text-3xl font-bold tracking-tight text-on-surface mt-2">Colaboramos con los mejores</h2>
         </div>
         <div class="relative mask-carousel">
-            <div class="flex animate-marquee whitespace-nowrap gap-20 items-center w-max">
+            <div class="flex animate-marquee hover:[animation-play-state:paused] whitespace-nowrap items-center w-max">
                 <!-- Set 1 -->
-                <div class="flex items-center gap-20 grayscale opacity-40 hover:grayscale-0 hover:opacity-100 transition-all duration-500 cursor-default">
-                    <div class="text-xl font-black tracking-tighter uppercase">Walmart</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">Oxígeno</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">MetaKapitales</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">Van der Laat &amp; Jiménez</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">Eliseo Vargas</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">B&amp;M Ingeniería</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">SCH Consultoría</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">RAE Ingenieros</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">Prodesco Verde</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">Constructora Block</div>
+                <div class="flex items-center gap-12 md:gap-16 pr-12 md:pr-16 text-on-surface/55 hover:text-on-surface transition-colors duration-500 cursor-default">
+                    <span class="text-xl font-black tracking-tighter uppercase">Walmart</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">Oxígeno Playground</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">MetaKapitales</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">Constructora Van der Laat y Jiménez</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">Constructora Eliseo Vargas</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">Constructora B&amp;M Ingeniería</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">SCH Consultoría y Construcción</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">RAE Ingenieros</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">Prodesco Verde</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">Constructora Block</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
                 </div>
                 <!-- Set 2 (duplicado para loop infinito) -->
-                <div class="flex items-center gap-20 grayscale opacity-40 hover:grayscale-0 hover:opacity-100 transition-all duration-500 cursor-default">
-                    <div class="text-xl font-black tracking-tighter uppercase">Walmart</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">Oxígeno</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">MetaKapitales</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">Van der Laat &amp; Jiménez</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">Eliseo Vargas</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">B&amp;M Ingeniería</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">SCH Consultoría</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">RAE Ingenieros</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">Prodesco Verde</div>
-                    <div class="text-xl font-black tracking-tighter uppercase">Constructora Block</div>
+                <div aria-hidden="true" class="flex items-center gap-12 md:gap-16 pr-12 md:pr-16 text-on-surface/55 hover:text-on-surface transition-colors duration-500 cursor-default">
+                    <span class="text-xl font-black tracking-tighter uppercase">Walmart</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">Oxígeno Playground</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">MetaKapitales</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">Constructora Van der Laat y Jiménez</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">Constructora Eliseo Vargas</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">Constructora B&amp;M Ingeniería</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">SCH Consultoría y Construcción</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">RAE Ingenieros</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">Prodesco Verde</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
+                    <span class="text-xl font-black tracking-tighter uppercase">Constructora Block</span>
+                    <span class="w-1.5 h-1.5 rounded-full bg-primary/50 shrink-0"></span>
                 </div>
             </div>
         </div>
@@ -328,47 +430,49 @@
     <!-- Contact Section -->
     <section class="py-32 bg-white" id="contacto">
         <div class="max-w-[1200px] mx-auto px-6">
-            <div class="bg-surface rounded-[3rem] p-12 md:p-20 shadow-sm border border-black/[0.02]">
+            <div class="bg-surface rounded-[3rem] p-10 md:p-20 shadow-sm border border-black/[0.02]">
                 <div class="max-w-3xl mx-auto text-center mb-16 space-y-4">
                     <h2 class="text-5xl font-bold tracking-tight text-on-surface">Iniciemos su Proyecto</h2>
                     <p class="text-on-surface-variant text-xl">Asesoría técnica inmediata para requerimientos de
                         señalización vial.</p>
                 </div>
-                <form id="contactForm" class="grid grid-cols-1 gap-12 max-w-4xl mx-auto">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <form id="contactForm" class="grid grid-cols-1 gap-10 max-w-4xl mx-auto">
+                    <input type="checkbox" id="contactBotcheck" name="botcheck" class="hidden" style="display: none;" tabindex="-1" autocomplete="off">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                         <div class="space-y-2">
-                            <label
+                            <label for="contactName"
                                 class="text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">Nombre
                                 Completo</label>
                             <input id="contactName" required
-                                class="w-full bg-white border border-black/10 rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all py-4 px-6 text-on-surface placeholder:text-black/20"
+                                class="w-full bg-white border border-black/10 rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all py-4 px-6 text-on-surface placeholder:text-black/25"
                                 placeholder="Ej: Juan Pérez" type="text">
                         </div>
                         <div class="space-y-2">
-                            <label
+                            <label for="contactEmail"
                                 class="text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">Correo
                                 Electrónico</label>
                             <input id="contactEmail" required
-                                class="w-full bg-white border border-black/10 rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all py-4 px-6 text-on-surface placeholder:text-black/20"
+                                class="w-full bg-white border border-black/10 rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all py-4 px-6 text-on-surface placeholder:text-black/25"
                                 placeholder="juan@ejemplo.com" type="email">
                         </div>
                         <div class="space-y-2">
-                            <label
-                                class="text-[11px] font-bold uppercase tracking-widest text-on-surface-variant">Numero
-                                de telefono</label>
+                            <label for="contactPhone"
+                                class="text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">Número
+                                de Teléfono</label>
                             <input id="contactPhone" required
-                                class="w-full bg-white border border-black/10 rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all py-4 px-6 text-on-surface placeholder:text-black/20"
-                                placeholder="123456789" type="number">
+                                class="w-full bg-white border border-black/10 rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all py-4 px-6 text-on-surface placeholder:text-black/25"
+                                placeholder="Ej: 8888-8888" type="tel">
                         </div>
                     </div>
                     <div class="space-y-2">
-                        <label
+                        <label for="contactMessage"
                             class="text-[11px] font-bold uppercase tracking-widest text-on-surface-variant ml-1">Mensaje
                             o Requerimientos</label>
                         <textarea id="contactMessage" required
-                            class="w-full bg-white border border-black/10 rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all py-4 px-6 text-on-surface placeholder:text-black/20 resize-none"
+                            class="w-full bg-white border border-black/10 rounded-2xl focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all py-4 px-6 text-on-surface placeholder:text-black/25 resize-none"
                             placeholder="Describa brevemente su proyecto..." rows="4"></textarea>
                     </div>
+                    <div id="formStatus" class="hidden rounded-2xl px-6 py-4 text-sm font-medium text-center"></div>
                     <div class="flex justify-center">
                         <button id="submitBtn"
                             class="bg-primary text-white px-16 py-5 rounded-full font-bold text-base tracking-tight hover:bg-orange-600 transition-all hover:shadow-lg disabled:opacity-50 disabled:cursor-not-allowed active:scale-[0.98]"
@@ -420,9 +524,9 @@
                 <div class="space-y-6">
                     <h4 class="text-[11px] font-bold text-white uppercase tracking-widest">Información</h4>
                     <nav class="flex flex-col gap-3">
-                        <a class="hover:text-white transition-all text-[13px]" href="#">Aviso de Privacidad</a>
-                        <a class="hover:text-white transition-all text-[13px]" href="#">Términos de Servicio</a>
-                        <a class="hover:text-white transition-all text-[13px]" href="#">Soporte Técnico</a>
+                        <a class="hover:text-white transition-all text-[13px]" href="#contacto">Cotizaciones</a>
+                        <a class="hover:text-white transition-all text-[13px]" href="#contacto">Soporte Técnico</a>
+                        <a class="hover:text-white transition-all text-[13px]" href="https://wa.me/50683996025" target="_blank" rel="noopener noreferrer">WhatsApp Directo</a>
                     </nav>
                 </div>
                 <div class="space-y-8">
@@ -450,7 +554,7 @@
                         </a>
                     </div>
                     <div class="text-[10px] uppercase tracking-widest font-semibold">
-                        © 2024 RAPI DEMARCACIONES. <br>TODOS LOS DERECHOS RESERVADOS.
+                        © 2026 RAPI DEMARCACIONES. <br>TODOS LOS DERECHOS RESERVADOS.
                     </div>
                 </div>
             </div>
@@ -458,55 +562,140 @@
                 class="pt-8 border-t border-white/5 text-[12px] flex flex-col md:flex-row justify-between items-center gap-4">
                 <p class="">San José, Costa Rica — Tres Ríos, Cartago</p>
                 <div class="flex gap-6">
-                    <a class="hover:underline" href="#">Legal</a>
-                    <a class="hover:underline" href="#">Privacidad</a>
+                    <a class="hover:text-white transition-colors" href="mailto:info@rapi-demarcaciones.com">info@rapi-demarcaciones.com</a>
                 </div>
             </div>
         </div>
     </footer>
 
     <script>
+        const galleryProjects = [
+            {
+                src: '/assets/images/proyecto_maxipali.jpg',
+                title: 'Comercio Retail — Maxi Palí',
+                desc: 'Pasos peatonales, señalización de alto y cordones de seguridad en zona comercial.'
+            },
+            {
+                src: '/assets/images/proyecto_azotea.jpg',
+                title: 'Parqueo en Azotea y Reductores',
+                desc: 'Demarcación en superficie epóxica de alto tráfico, reductores de velocidad y zonas amarillas.'
+            },
+            {
+                src: '/assets/images/proyecto_subterraneo.jpg',
+                title: 'Estacionamiento Subterráneo',
+                desc: 'Numeración de espacios, franjas diagonales de seguridad y delimitación de parqueos.'
+            },
+            {
+                src: '/assets/images/proyecto_via_publica.jpg',
+                title: 'Vía Pública y Carriles',
+                desc: 'Líneas longitudinales, flechas direccionales y señalización de ceda en carretera.'
+            },
+            {
+                src: '/assets/images/proyecto_ley7600.jpg',
+                title: 'Espacios Accesibles Ley 7600',
+                desc: 'Estacionamientos preferenciales y zonas peatonales seguras sobre adoquín.'
+            },
+            {
+                src: '/assets/images/proyecto_acceso_adoquin.jpg',
+                title: 'Control de Flujo en Adoquín',
+                desc: 'Flechas direccionales, pasos peatonales y señalización de ceda en acceso vehicular.'
+            },
+            {
+                src: '/assets/images/proyecto_residencial.jpg',
+                title: 'Parqueo de Condominio',
+                desc: 'Trazado de precisión en asfalto nuevo para complejos habitacionales.'
+            },
+            {
+                src: '/assets/images/proyecto_control_acceso.jpg',
+                title: 'Señalización Vertical y Accesos',
+                desc: 'Rotulación reglamentaria de velocidad máxima, agujas y control vehicular.'
+            }
+        ];
+
+        let currentLightboxIndex = 0;
+
+        function renderLightbox() {
+            const item = galleryProjects[currentLightboxIndex];
+            document.getElementById('lightboxImg').src = item.src;
+            document.getElementById('lightboxImg').alt = item.title;
+            document.getElementById('lightboxTitle').textContent = item.title;
+            document.getElementById('lightboxDesc').textContent = item.desc;
+        }
+
+        function openLightbox(index) {
+            currentLightboxIndex = index;
+            renderLightbox();
+            const lb = document.getElementById('lightbox');
+            lb.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        function changeLightbox(delta) {
+            currentLightboxIndex = (currentLightboxIndex + delta + galleryProjects.length) % galleryProjects.length;
+            renderLightbox();
+        }
+
+        document.addEventListener('keydown', function (e) {
+            const lb = document.getElementById('lightbox');
+            if (lb.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') changeLightbox(-1);
+            if (e.key === 'ArrowRight') changeLightbox(1);
+        });
+
         document.getElementById('contactForm').addEventListener('submit', function (e) {
             e.preventDefault();
 
             const btn = document.getElementById('submitBtn');
+            const statusEl = document.getElementById('formStatus');
             btn.innerText = 'Enviando...';
             btn.disabled = true;
+            statusEl.className = 'hidden';
 
-            const name = document.getElementById('contactName').value;
-            const email = document.getElementById('contactEmail').value;
-            const phone = document.getElementById('contactPhone').value;
-            const message = document.getElementById('contactMessage').value;
+            const name = document.getElementById('contactName').value.trim();
+            const email = document.getElementById('contactEmail').value.trim();
+            const phone = document.getElementById('contactPhone').value.trim();
+            const message = document.getElementById('contactMessage').value.trim();
+            const botcheck = document.getElementById('contactBotcheck').checked;
 
-            // Si se abre directo como archivo file:///, redireccionar a localhost:3000
-            const endpoint = (window.location.protocol === 'file:') ? 'http://localhost:3000/api/quote' : '/api/quote';
-
-            fetch(endpoint, {
+            fetch("https://api.web3forms.com/submit", {
                 method: "POST",
                 headers: {
                     'Content-Type': 'application/json',
                     'Accept': 'application/json'
                 },
                 body: JSON.stringify({
-                    nombre: name,
-                    correo: email,
-                    phone: phone,
-                    mensaje: message
+                    access_key: "d10160ac-3685-4fee-8ac9-4fdaa102cde5",
+                    subject: `Nueva Cotización Web — ${name}`,
+                    from_name: "Rapi Demarcaciones Web",
+                    name: name,
+                    email: email,
+                    replyto: email,
+                    "Teléfono": phone,
+                    "Mensaje": message,
+                    botcheck: botcheck
                 })
             }).then(async response => {
                 const data = await response.json().catch(() => ({}));
-                if (!response.ok) {
-                    throw new Error(data.error || "Fallo en la respuesta del servidor");
+                if (!response.ok || !data.success) {
+                    throw new Error(data.message || "No se pudo enviar la consulta. Intente nuevamente.");
                 }
                 return data;
-            }).then(data => {
-                alert("¡Cotización recibida exitosamente! Nos pondremos en contacto pronto a tu correo.");
+            }).then(() => {
+                statusEl.textContent = "¡Cotización recibida exitosamente! Nos pondremos en contacto pronto.";
+                statusEl.className = "rounded-2xl px-6 py-4 text-sm font-medium text-center bg-green-50 text-green-800 border border-green-200";
                 btn.innerText = 'Enviar Consulta';
                 btn.disabled = false;
                 document.getElementById('contactForm').reset();
             }).catch(error => {
                 console.error(error);
-                alert(error.message);
+                statusEl.textContent = error.message || "Ocurrió un error al enviar la consulta.";
+                statusEl.className = "rounded-2xl px-6 py-4 text-sm font-medium text-center bg-red-50 text-red-700 border border-red-200";
                 btn.innerText = 'Enviar Consulta';
                 btn.disabled = false;
             });
